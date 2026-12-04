@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CFA Level I — Study Command Centre</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <script defer src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+    <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+    <script defer src="config.js"></script>
+    <script defer src="storage.js"></script>
+    <script defer src="excel-handler.js"></script>
+    <script defer src="scheduler.js"></script>
+    <script defer src="charts.js"></script>
+    <script defer src="dashboard.js"></script>
+    <script defer src="tracker.js"></script>
+    <script defer src="calendar.js"></script>
+    <script defer src="analytics.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div id="login-screen" class="login-screen">
+      <div class="card login-card">
+        <div class="login-header">
+          <div class="brand-icon" style="width:42px;height:42px;margin:0 auto 10px;">
+            <i data-lucide="lock"></i>
+          </div>
+          <h1>CFA Level I — Study Command Centre</h1>
+          <p class="muted">Sign in to access your study dashboard</p>
+        </div>
+        <form id="login-form" class="stack-sm">
+          <label class="field-lbl">
+            Login ID
+            <input type="text" id="login-id" class="input-sm" placeholder="Enter Login ID" autocomplete="username" required />
+          </label>
+          <label class="field-lbl">
+            Password
+            <div class="pw-wrap">
+              <input type="password" id="login-password" class="input-sm" style="width:100%;padding-right:60px;" placeholder="Enter Password" autocomplete="current-password" required />
+              <button type="button" id="toggle-pw-btn" class="pw-toggle">Show</button>
+            </div>
+          </label>
+          <div id="login-error" class="alert-item alert-danger" style="display:none;"></div>
+          <button type="submit" class="btn-primary" style="width:100%;padding:10px;">Sign In</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="app-shell" class="app-shell" style="display:none;">
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon">
+            <i data-lucide="trending-up"></i>
+          </div>
+          <div>
+            <div class="brand-title">CFA Level I</div>
+            <div class="brand-sub">Study Command Centre</div>
+          </div>
+        </div>
+        <nav id="sidebar-nav" class="sidebar-nav"></nav>
+        <div id="sidebar-footer" class="sidebar-footer"></div>
+      </aside>
+
+      <div class="main-wrap">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button type="button" class="mobile-menu-btn" data-action="toggle-sidebar" title="Menu">
+              <i data-lucide="menu"></i>
+            </button>
+            <div>
+              <h1 id="topbar-title" class="topbar-title">Overview</h1>
+              <p id="topbar-sub" class="topbar-sub">Loading CFA Level I Study Command Centre...</p>
+            </div>
+          </div>
+          <div class="topbar-right">
+            <div id="topbar-projected" class="projected-pill"></div>
+            <button type="button" class="btn-secondary" data-action="export-excel">
+              <i data-lucide="download"></i>
+              <span>Export Excel</span>
+            </button>
+            <button type="button" class="btn-secondary" data-action="logout" title="Sign Out">
+              <i data-lucide="log-out"></i>
+              <span>Sign Out</span>
+            </button>
+          </div>
+        </header>
+
+        <main id="main-content" class="main-content">
+          <div class="card card-pad" style="text-align:center;padding:48px;">
+            Loading CFA Level I Study Command Centre...
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
