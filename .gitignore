@@ -1,0 +1,9 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Optional: Uncomment below if making repo public without your personal workbook
+# CFA_L1_Study_Tracker_2Dec.xlsx
